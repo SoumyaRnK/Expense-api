@@ -1,6 +1,7 @@
-import express, { Request, Response, NextFunction } from 'express';
+import express from 'express';
+import type { Request, Response, NextFunction } from 'express';
 import cors from 'cors';
-import expenseRoutes from './routes/expense';
+import expenseRoutes from './routes/expense.js';
 
 const app = express();
 const PORT = process.env.PORT || 5000;

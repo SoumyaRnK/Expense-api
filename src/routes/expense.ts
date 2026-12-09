@@ -1,7 +1,8 @@
-import { Router, Request, Response } from 'express';
-import { createExpenseSchema } from '../schemas/expense.schema';
+import { Router } from 'express';
+import type { Request, Response } from 'express';
+import { createExpenseSchema } from '../schemas/expense.schema.js';
 
-const router = Router();
+const router: ReturnType<typeof Router> = Router();
 
 interface Expense {
   id: string;
